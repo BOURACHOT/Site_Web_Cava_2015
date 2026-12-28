@@ -9,12 +9,6 @@
 
 
 </style>
-
-<!--debut script recaptcha -->
-<script src="https://www.google.com/recaptcha/api.js"></script> 
-<!--debut script recaptcha -->
-
-
 <script type="text/javascript">
 <!--
 function MM_swapImgRestore() { //v3.0
@@ -139,7 +133,7 @@ function MM_swapImage() { //v3.0
               
               
               
-                  <h1>CONTACT </h1>
+                 
                   
                   
                   
@@ -148,22 +142,7 @@ function MM_swapImage() { //v3.0
                   
                   
                 
-                <p>
-                
-                Comité d'Animation des Vergers d'Aubeterre (C.A.V.A)<br />
-
-                3 impasse du pont<br />
-
-                63118 CEBAZAT [voir le plan]<br />
-
-                tél : 04 73 25 65 27<br />
-
-                 <a href="mailto:contact@cava-cebazat.fr">Email </a>(avec logiciel de messagerie)<br />
-                </p>
-                <p>
-               <img src="../images/generique/carte-local-google-map.jpg" alt="map local" />
-                </p>
-                  
+               
                   
                   
                   
@@ -175,30 +154,21 @@ function MM_swapImage() { //v3.0
                 <p><br />
                     <br />
                       <div align="center">
-						 
-						 
-					<form method="POST" action="../php/formmail2.php">
-                <input type="hidden" name="subject" value="formmail">
-                 <table>
-                 <tr><td>Votre Nom:</td>
-                 <td><input type="text" name="realname" size="30"></td></tr>
-                 <tr><td>Votre Email:</td>
-                 <td><input type="text" name="email" size="30"></td></tr>
-                 <tr><td>Sujet:</td>
-                 <td><input type="text" name="title" size="30"></td></tr>
-                 <tr><td colspan="2">Commentaires:<br>
-                 <textarea COLS="50" ROWS="6" name="comments"></textarea>
-                 </td></tr>
-                 </table>
-                  <br>
-                 
-                 <!--mise en place du recapcha -->
-                  <div class="g-recaptcha" 
-         			 data-sitekey="6Ld9WI0UAAAAAJ_fVXiAaWYOZf3XIdpLQsshVRCK">
-         		 </div>
-                 <input type="submit" id="valider" value="valider"> 
-                   <input type="reset" value="Annuler">
-                
+ <form method="POST" action="formmail2_aurore.php" >
+<input type="hidden" name="subject" value="formmail">
+ <table>
+ <tr><td>Votre Nom:</td>
+ <td><input type="text" name="realname" size="30"></td></tr>
+ <tr><td>Votre Email:</td>
+ <td><input type="text" name="email" size="30"></td></tr>
+ <tr><td>Sujet:</td>
+ <td><input type="text" name="title" size="30"></td></tr>
+ <tr><td colspan="2">Commentaires:<br>
+ <textarea COLS="50" ROWS="6" name="comments"></textarea>
+ </td></tr>
+ </table>
+ <br> <input type="submit" value="Envoyer"> -
+ <input type="reset" value="Annuler">
  </form>
  </div>
                 </p>
@@ -214,11 +184,9 @@ function MM_swapImage() { //v3.0
                   
                    
                 <br />
-                           </div></td>
-              <td width="12" align="left" valign="middle" class="bord_droit">
-				  <p>&nbsp;</p>
-                  <p>&nbsp;</p>
-		     </td>
+                             </div></td>
+              <td width="12" align="left" valign="middle" class="bord_droit"><p>&nbsp;</p>
+                  <p>&nbsp;</p></td>
             </tr>
             <tr>
               <!-- <td width="12" height="12" align="right" valign="top"><img src="../images/cadre_principal/coin_gauche_bas.gif" alt="coin bas gauche" width="12" height="12" /></td>  -->
@@ -227,8 +195,8 @@ function MM_swapImage() { //v3.0
             </tr>
           </table>
           <p class="style5"></p></td>
-        <td rowspan="2"><img src="../images/generique/pixel.gif" alt="pixel" width="10" height="300" /></td>
-      </td></tr>
+        <td rowspan="2"><img src="../images/generique/pixel.gif" alt="pixel" width="10" height="300" /></td></td>
+      </tr>
       
       <tr>
         <td align="left"><img src="../images/generique/pixel.gif" alt="pixel" width="149" height="10" /></td>
